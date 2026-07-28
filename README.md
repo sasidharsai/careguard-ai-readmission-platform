@@ -57,12 +57,12 @@ careguard-ai-readmission-platform/
 ## Screenshots
 
 ### Power BI Dashboard
-![Executive Overview](powerbi/dashboard_page1_executive.png)
-![Model Monitoring](powerbi/dashboard_page4_monitoring.png)
+![Executive Overview](Power%20bi/dashboard_page1_executive.png)
+![Model Monitoring](Power%20bi/dashboard_page4_monitoring.png)
 
 ### Power Automate Workflows
-![Workflow 1](automation/powerautomate_flow1_diagram.png)
-![Workflow 2](automation/powerautomate_flow2_diagram.png)
+![Workflow 1](Automation/powerautomate_flow1_diagram.png)
+![Workflow 2](Automation/powerautomate_flow2_diagram.jpeg)
 
 ## Author
 
