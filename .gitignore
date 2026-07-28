@@ -1,0 +1,25 @@
+# Datasets (too large for GitHub)
+*.csv
+
+# Environment variables and API keys
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Model files (large)
+*.pkl
+
+# Power BI file
+*.pbix
+
+# Excel files
+*.xlsx
+
+# IDE
+.vscode/
+.idea/
