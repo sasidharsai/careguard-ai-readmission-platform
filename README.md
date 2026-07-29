@@ -35,10 +35,10 @@ The project covers the complete data science and ML engineering lifecycle, inclu
 
 ## 🛠️ Tools & Technologies
 
-- **Programming:** Python, SQL
+- **Programming:** Python, SQL,SQlite
 - **Data Science:** Pandas, NumPy, Scikit-learn, LightGBM, XGBoost, SHAP
 - **Forecasting:** Prophet
-- **API & Deployment:** FastAPI, Uvicorn, Docker, Pydantic
+- **API & Deployment:** FastAPI, Uvicorn, Docker,
 - **Visualization:** Power BI (DAX, Power Query), Matplotlib, Seaborn
 - **Automation:** Microsoft Power Automate, SharePoint, Teams, Planner, Outlook
 - **Generative AI:** Google Gemini API
@@ -141,6 +141,25 @@ Designed a 4-page executive dashboard covering:
 
 ---
 
+---
+### 8. SQL Analysis
+Ten analytical SQL queries covering key hospital business questions:
+
+- Overall readmission metrics and rates
+- Readmission patterns by age group
+- Discharge destination risk analysis
+- Prior hospital utilization impact
+- Length of stay correlation
+- Top diagnoses by volume and readmission rate
+- Multi-dimensional analysis (age × admission type)
+- Diagnosis groups ranked by risk using window functions
+- High-risk patient cohort identification using CTEs
+- Executive summary combining key metrics via UNION
+
+SQL techniques demonstrated: aggregations, GROUP BY, HAVING, WHERE, ORDER BY, CASE statements, subqueries, CTEs (WITH clause), window functions (RANK OVER), and UNION ALL.
+
+---
+
 ## 🔍 Key Insights
 
 ### Patient Population
@@ -213,6 +232,7 @@ careguard-ai-readmission-platform/
 ├── 03_modeling.ipynb
 ├── 04_forecasting.ipynb
 ├── 05_powerautomate_data_prep.ipynb
+├── 06_sql_analysis.ipynb
 │
 ├── API/
 │   ├── main.py
